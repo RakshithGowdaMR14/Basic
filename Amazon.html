@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon</title>
+    <style>
+        .amz
+        {
+            height: 100px;
+        }
+        #sign{
+            border: 1px;
+        }
+        body{
+            display:flex;
+            align-items: center;
+            justify-content: center;
+            line-height: 1.25;
+            flex-direction: column;
+            margin: 0;
+            font-family:Arial,sans-serif ;
+        }
+        .main{
+            background-color: #fff;
+            border-radius: 10px;
+            border: 0.1px solid rgb(222, 219, 219);
+            padding: 3px 20px;
+            width: 340px;
+            height: 350px;
+            text-align: center;
+            margin-top: -25px;
+    
+        }
+        
+        .hidden{
+            display: none;
+        }
+        #head{
+            display: block;
+            width: 100%;
+            margin-top: 10px;
+            margin-bottom: 5px;
+            text-align: left;
+            font-size: 20px;
+        }
+        label{
+            display: block;
+            width: 100%;
+            margin-top: 10px;
+            margin-bottom: 10px;
+            text-align: left;
+            font-size: 15px;
+        }
+        input{
+            display: block;
+            width: 100%;
+            margin-bottom: 15px;
+            padding: 10px;
+            box-sizing: border-box;
+            border: 1px solid rgb(162, 162, 162);
+            border-radius: 5px;
+        }
+        button{
+            padding: 8px;
+            border-radius: 25px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            border:none;
+            color: black;
+            background-color:  rgb(243, 217, 19);
+            width: 100%;
+            font-size: 14px;
+            cursor: pointer;
+        }
+        button:hover{
+            background-color: rgb(237, 212, 22);
+        }
+        p{
+            font-size: 13px;
+            text-align: left;
+            color: black;
+        }
+        #business{
+            text-align: left;
+            font-size: 13px;
+            margin-top: 1px;
+            color: rgb(63, 181, 224);
+        }
+        #buy{
+            font-size: 13px;
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <img   class="amz" src="https://tse3.mm.bing.net/th/id/OIP.iVUotZyo6GIcfjPqt0oMkAHaD8?pid=Api&P=0&h=180">
+    
+    
+    <div  id="email-section" class="main">
+            <label id="head">Sign in or create account</label>
+            <label for="mob"><b>Enter mobile number or email</b></label>
+        <input name="mob" type="text" id="mob" required>
+        <button  onclick="sendOTP()">Continue</button>
+
+        
+        <p>By continuing, you agree to Amazon's <a id="business" href="https://www.amazon.in/gp/help/customer/display.html/ref=ap_signin_notification_condition_of_use?ie=UTF8&nodeId=200545940">Conditions of Use</a> and <a id="business"href="https://www.amazon.in/gp/help/customer/display.html/ref=ap_signin_notification_privacy_notice?ie=UTF8&nodeId=200534380">Privacy Notice</a>.</p>
+        <hr>
+        <p id="buy"><b>Buying for work ?</b></p>
+        <p ><a id="business" href="https://www.amazon.in/business/register/org/landing?ref_=ab_reg_signin_unifiedauth">Create a free business account</a></p>
+    </div>
+
+
+    <div id="otp-section" class="main hidden">
+            <label id="head">Verify mobile number</label>
+            <label>Enter the One Time Password(OTP) that we sent you</label>
+            <p id="displaytext"></p>
+            <label for="otp"><b>Enter OTP</b></label>
+        <input name="mob" type="text" id="otp" required>
+        <p id="err"></p>
+        <button  onclick="verifyOTP()">Verify mobile number</button>
+
+        <p><a href="Amazon.html">Resend OTP</a></p>
+    </div>
+
+    <script src="Amazon.js"></script>
+</body>
+</html>
